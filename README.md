@@ -69,3 +69,8 @@ Before deploying your app, you need to verify the domain by adding it to the [Do
 
 - [ChatKit JavaScript Library](http://openai.github.io/chatkit-js/)
 - [Advanced Self-Hosting Examples](https://github.com/openai/openai-chatkit-advanced-samples)
+
+
+## Sample Prompts
+
+    1. are there any legal contracts for the general contractor brassfield & gorrie? if so, what are the contractual agreements for change orders?
